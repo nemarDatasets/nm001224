@@ -1,0 +1,106 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Clare D Harris": {},
+    "Roshini Randeniya": {},
+    "Elise Rowe": {},
+    "Marta I Garrido": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5769141.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/cercor/bhx087",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/s0167-8760(02)00151-4",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/s1053-8119(09)70867-5",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1101/100487",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1109/ijcnn.2018.8489475",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/conf.neuro.09.2009.01.404",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/fnins.2023.1133834",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001224",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001224",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG_Auditory_Oddball_Raw_Data",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.01 GB (23 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw 64-channel Biosemi EEG recorded at the Queensland Brain Institute from 21 healthy participants performing an auditory oddball paradigm. The paradigm elicits P300-type responses to predicted and unpredicted tones. The dataset was released to support Bayesian model selection mapping for group M/EEG studies, and is a BIDS conversion of the original figshare deposit.",
+  "methods_description": "EEG was recorded with a 64-channel Biosemi system at 1024 Hz at the Queensland Brain Institute, Australia. Twenty-one healthy participants completed an auditory oddball paradigm as described in Garrido et al. (2017). All participants gave written informed consent.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "Bayesian model selection"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "5541dc4cdc925ec1d5bb7663158bc0d4ea9306d2c8cb31a2021538e8902e8c38"
+}
