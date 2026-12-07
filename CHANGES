@@ -1,3 +1,11 @@
+1.0.2 2026-12-07
+  - Task label changed from p300 to audiospatialattention, the publication's name for the task (Harris et al. 2018, "audio-spatial attention task"): the 21 recordings, channels.tsv and eeg.json files were renamed in place (git mv; the BDF content is unchanged) and scans.tsv and TaskName updated. p300 was not a task name used by the source record or the publication.
+  - EthicsApprovals now quotes the approval sentence of Harris et al. (2018), the article that cites this record; the earlier text stated consent, not an approval.
+  - The associated publication is now Harris et al. (2018), Front Neurosci 12:598; Garrido et al. (2017) is kept as the paradigm reference.
+  - Eye channels LH, RH, LV, UV are typed EOG (the publication describes these four eye electrodes); EEGChannelCount 72 -> 68, EOGChannelCount 0 -> 4; TaskDescription added from the publication.
+  - Name and README title now say what the dataset contains; the source record title "EEG_Auditory_Oddball_Raw_Data", creators and version DOI are kept in the README Source and Citation sections and in HowToAcknowledge. README rewritten.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

@@ -1,0 +1,19 @@
+{
+  "TaskName": "audiospatialattention",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1024.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1846.9990234375,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 68,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Audio-spatial attention task (Harris et al., 2018, Front Neurosci 12:598): white noise in both ears and an oddball tone sequence (50 ms tones, 450 ms ISI, standard and deviant) in one ear; participants attended one ear and pressed 1 or 2 for single or double gaps in the white noise there, ignoring the tones; eight blocks of 190 s."
+}

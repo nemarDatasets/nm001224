@@ -1,42 +1,46 @@
-# EEG_Auditory_Oddball_Raw_Data
+# Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: EEG_Auditory_Oddball_Raw_Data. This deposit contains 21 participant(s); 21 EEG recording(s); task(s): p300. Source record: https://figshare.com/articles/EEG_Auditory_Oddball_Raw_Data/5769141/1.
-This dataset was obtained at the Queensland Brain Institute, Australia, using a 64 channel EEG Biosemi system. 21 healthy participants completed an auditory oddball paradigm (as described in Garrido et al., 2017). For a description of the oddball paradigm, please see Garrido et al., 2017: Garrido, M.I., Rowe, E.G., Halasz, V., & Mattingley, J. (2017). Bayesian mapping reveals that attention boosts neural responses to predicted and unpredicted stimuli. Cerebral Cortex, 1-12. DOI: 10.1093/cercor/bhx087 If you use this dataset, please cite its doi, as well as citing the associated methods paper, which is as follows:Harris, C.D., Rowe, E.G., Randeniya, R. and Garrido, M.I. (2018). Bayesian Model Selection Maps for group studies using M/EEG data. For scripts to analyse the data, please see: https://github.com/ClareDiane/BMS4EEG
-
-This BIDS dataset contains 21 recordings (21 BDF) from 21 subject labels, 12.0 h of data in total (measured from the file headers).
-
-
-## Citation and contact
-
-Clare D Harris, Roshini Randeniya, Elise Rowe, Marta I Garrido. "EEG_Auditory_Oddball_Raw_Data". https://figshare.com/articles/EEG_Auditory_Oddball_Raw_Data/5769141/1. This deposit is a signal-identical BIDS conversion of that release.
+Raw scalp EEG (BioSemi ActiveTwo, 64 scalp channels plus external electrodes, 1024 Hz, BDF) from 21 healthy adults performing an audio-spatial attention task: white noise was played to both ears and an oddball sequence of pure tones (standard 85%, deviant 15%) to one ear, while participants attended one ear and reported single or double gaps in the white noise on that side, ignoring the tones (`task-audiospatialattention`). One continuous recording per participant. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 
 ## Source
-Upstream record: EEG_Auditory_Oddball_Raw_Data, https://doi.org/10.6084/m9.figshare.5769141.v1 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.1093/cercor/bhx087
 
-## What was converted
-- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `p300` was taken from the upstream record text (the upstream record title names the paradigm 'Oddball' ("...EEG_Auditory_Oddball_Raw_Data..."); no file or folder name carries a task name).
+- Source title: EEG_Auditory_Oddball_Raw_Data
+- Source record: Harris, Clare D; Randeniya, Roshini; Rowe, Elise; Garrido, Marta I (2018). Figshare, version 1, https://doi.org/10.6084/m9.figshare.5769141.v1 (published 2018-01-27; the record's only version).
+- Licence of the source record: Creative Commons Attribution 4.0 International, as registered in the DataCite metadata of the version DOI (the Figshare API returns no licence field for this record). This dataset is distributed under the same licence (`CC-BY-4.0`).
+- Publication: Harris, C. D., Rowe, E. G., Randeniya, R., & Garrido, M. I. (2018). Bayesian Model Selection Maps for Group Studies Using M/EEG Data. Frontiers in Neuroscience, 12, 598. https://doi.org/10.3389/fnins.2018.00598 . The record's description names it as the associated methods paper, and the article's Results and reference list cite the raw dataset "EEG_Auditory_Oddball_Raw_Data" on Figshare.
+- The record also points to Garrido, Rowe, Halasz & Mattingley (2017), Cerebral Cortex (https://doi.org/10.1093/cercor/bhx087), for a description of the oddball paradigm.
 
-## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## What was converted and what was left out
 
-## Conversion
+- Converted: all 21 files of the source record (`sub-01_EEG.bdf` to `sub-21_EEG.bdf`), one BIDS recording per participant. The record holds no other files.
+- The BDF signal data were not modified. The BDF header's start date and the patient and recording identification fields were anonymised.
+- The record points to analysis scripts on GitHub (https://github.com/ClareDiane/BMS4EEG); they are not part of the record or of this dataset.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+## Participants and recordings
 
-## Licence and ethics status (2026-12-06)
+- Participants: 21. The publication states that twenty-one healthy adults took part; the record holds one recording for each, labelled `sub-01` to `sub-21` as in the source file names. `participants.tsv` lists the labels only.
+- Recordings: 21 continuous recordings, 11.99 h in total, measured from the file headers (29 to 45 minutes each).
+- Task label `audiospatialattention`: the publication's name for the task ("audio-spatial attention task"; "audio-spatial oddball attention task" in its abstract). The publication describes eight blocks of 190 s, each with 30 gap targets, attended-ear instructions and standard/deviant tones at 500 or 550 Hz.
+- Events: no `events.tsv` files were written. The publication states that targets, standards and deviants were recorded with unique trigger codes; they are in the BDF `Status` channel. The record does not list the code values.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: All participants gave written informed consent in accordance with the guidelines of the University of Queensland’s ethical committee, and were monetarily compensated for their time.
+## Channels
 
-## At a glance
+Each recording has 73 channels at 1024 Hz:
+- 64 scalp electrodes (10-10 system), as described in the publication.
+- `LH`, `RH`, `LV`, `UV`: the eye electrodes (lateral to the left and right outer canthi, below and above the left eye) that the publication describes for horizontal and vertical EOG; typed `EOG`.
+- `Nz`, `SNz`, `M1`, `M2`: four further external electrodes under these names, typed `EEG`; the publication does not describe them.
+- `Status`: trigger channel (`TRIG`).
 
-- 21 participant(s); 21 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).
+## Other content
 
-## Licence basis
+- `derivatives/neuralreport/`: an automated signal-quality summary (HTML report and JSON summary) computed by NEMAR from the converted recordings. It is not part of the source record.
 
-The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.5769141.v1.
+## Ethics
+
+`EthicsApprovals` quotes the publication (Methods, Participants): "This study was approved by the University of Queensland Human Research Ethics Committee."
+
+## Citation
+
+Please cite the source record (Harris, Randeniya, Rowe & Garrido, 2018, "EEG_Auditory_Oddball_Raw_Data", Figshare, https://doi.org/10.6084/m9.figshare.5769141.v1) and the publication (Harris et al., 2018, https://doi.org/10.3389/fnins.2018.00598).
