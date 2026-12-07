@@ -1,12 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)",
+  "description": "Raw 64-channel BioSemi ActiveTwo EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears and a sequence of standard (85%) and deviant (15%) pure tones to one ear. Participants attended one ear and reported single or double gaps in the white noise, ignoring the tones. The data are unprocessed BDF recordings, one continuous recording per participant, converted to BIDS.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. The task consisted of eight blocks of 190 s, each with 30 gap targets, attended-ear instructions, and standard/deviant tones at 500 or 550 Hz. Triggers for targets, standards and deviants are stored in the BDF Status channel. No filtering, re-referencing, resampling or epoching was applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Clare D Harris": {},
     "Roshini Randeniya": {},
     "Elise Rowe": {},
     "Marta I Garrido": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "spatial attention"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "BioSemi"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5769141.v1",
@@ -15,36 +44,6 @@
     },
     {
       "identifier": "10.1093/cercor/bhx087",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1016/s0167-8760(02)00151-4",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1016/s1053-8119(09)70867-5",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1101/100487",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1109/ijcnn.2018.8489475",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.3389/conf.neuro.09.2009.01.404",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.3389/fnins.2023.1133834",
       "identifier_type": "DOI",
       "relation_type": "References"
     },
@@ -57,16 +56,18 @@
       "identifier": "https://nemar.org/dataset/nm001224",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fnins.2018.00598",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "EEG_Auditory_Oddball_Raw_Data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.01 GB (23 files)"
   ],
@@ -78,29 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw 64-channel Biosemi EEG recorded at the Queensland Brain Institute from 21 healthy participants performing an auditory oddball paradigm. The paradigm elicits P300-type responses to predicted and unpredicted tones. The dataset was released to support Bayesian model selection mapping for group M/EEG studies, and is a BIDS conversion of the original figshare deposit.",
-  "methods_description": "EEG was recorded with a 64-channel Biosemi system at 1024 Hz at the Queensland Brain Institute, Australia. Twenty-one healthy participants completed an auditory oddball paradigm as described in Garrido et al. (2017). All participants gave written informed consent.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "auditory oddball"
-    },
-    {
-      "term": "P300"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "Bayesian model selection"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "5541dc4cdc925ec1d5bb7663158bc0d4ea9306d2c8cb31a2021538e8902e8c38"
+  "source_hash": "b5cb11cec114fe8f010930065140c171555b9ce349e688402a3b38cc95941284"
 }
