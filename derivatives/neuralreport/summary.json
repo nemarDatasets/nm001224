@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T08:00:49+00:00",
   "dataset_id": "bids",
-  "dataset_title": "EEG_Auditory_Oddball_Raw_Data",
+  "dataset_title": "Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
