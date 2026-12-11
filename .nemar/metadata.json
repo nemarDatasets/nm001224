@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)",
-  "description": "Raw 64-channel BioSemi EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears with a sequence of standard (85%) and deviant (15%) pure tones to one ear, while participants attended to one ear and reported gaps in the noise on that side. Each participant has one continuous, unprocessed BDF recording, converted to BIDS from a Figshare source record.",
+  "title": "EEG_Auditory_Oddball_Raw_Data",
+  "description": "Raw 64-channel BioSemi EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears with a sequence of standard (85%) and deviant (15%) pure tones to one ear, while participants attended to one ear and reported gaps in the noise on that side. Each participant has one continuous, unprocessed BDF recording, converted to BIDS from a Figshare source record. This deposit is the raw replication dataset from Harris et al. (2018, Figshare 10.6084/m9.figshare.5769141.v1), not the original paradigm's cohort (Garrido et al., 2017, doi:10.1093/cercor/bhx087) or the separately archived preprocessed release.",
   "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. The task comprised eight blocks of 190 s with 30 gap targets each, attended-ear instructions, and standard/deviant tones at 500 or 550 Hz. Triggers are stored in the BDF Status channel. No filtering, re-referencing, resampling or epoching was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",

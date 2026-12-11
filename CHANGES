@@ -1,3 +1,8 @@
+1.0.4 2026-12-11
+  - Set exact Figshare source title "EEG_Auditory_Oddball_Raw_Data" (10.6084/m9.figshare.5769141.v1) in dataset_description.json Name, README heading, .nemar/metadata.json title, and regenerated NeuralReport files per denial UID 223120.
+  - Clarified in README and .nemar/metadata.json description that this deposit is the raw replication dataset from Harris et al. (2018), not the original paradigm cohort (Garrido et al., 2017, doi:10.1093/cercor/bhx087) or the separately archived preprocessed release.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-11
   - Pinned SourceDatasets Version to "1" for Figshare release 10.6084/m9.figshare.5769141.v1, synced NeuralReport dataset_title to Name, removed unchanged-signal phrasing from CHANGES, and added .gitattributes.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).

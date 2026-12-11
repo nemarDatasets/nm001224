@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)`.
+Automated signal quality and feasibility summary for `EEG_Auditory_Oddball_Raw_Data`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
