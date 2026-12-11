@@ -25,5 +25,6 @@
     "This study was approved by the University of Queensland Human Research Ethics Committee."
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the source record (Harris, Randeniya, Rowe & Garrido, 2018, 'EEG_Auditory_Oddball_Raw_Data', Figshare, doi:10.6084/m9.figshare.5769141.v1) and the publication Harris, Rowe, Randeniya & Garrido (2018), Frontiers in Neuroscience 12:598, doi:10.3389/fnins.2018.00598."
+  "HowToAcknowledge": "Please cite the source record (Harris, Randeniya, Rowe & Garrido, 2018, 'EEG_Auditory_Oddball_Raw_Data', Figshare, doi:10.6084/m9.figshare.5769141.v1) and the publication Harris, Rowe, Randeniya & Garrido (2018), Frontiers in Neuroscience 12:598, doi:10.3389/fnins.2018.00598.",
+  "DatasetDOI": "10.82901/nemar.nm001224"
 }
