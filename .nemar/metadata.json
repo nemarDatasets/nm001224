@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Audio-spatial attention oddball: raw 64-channel BioSemi EEG (21 participants)",
-  "description": "Raw 64-channel BioSemi ActiveTwo EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears and a sequence of standard (85%) and deviant (15%) pure tones to one ear. Participants attended one ear and reported single or double gaps in the white noise, ignoring the tones. The data are unprocessed BDF recordings, one continuous recording per participant, converted to BIDS.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. The task consisted of eight blocks of 190 s, each with 30 gap targets, attended-ear instructions, and standard/deviant tones at 500 or 550 Hz. Triggers for targets, standards and deviants are stored in the BDF Status channel. No filtering, re-referencing, resampling or epoching was applied.",
+  "description": "Raw 64-channel BioSemi EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears with a sequence of standard (85%) and deviant (15%) pure tones to one ear, while participants attended to one ear and reported gaps in the noise on that side. Each participant has one continuous, unprocessed BDF recording, converted to BIDS from a Figshare source record.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. The task comprised eight blocks of 190 s with 30 gap targets each, attended-ear instructions, and standard/deviant tones at 500 or 550 Hz. Triggers are stored in the BDF Status channel. No filtering, re-referencing, resampling or epoching was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,17 +23,15 @@
       "term": "spatial attention"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "BioSemi"
     },
     {
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
@@ -60,7 +58,7 @@
     {
       "identifier": "10.3389/fnins.2018.00598",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b5cb11cec114fe8f010930065140c171555b9ce349e688402a3b38cc95941284"
+  "source_hash": "73ad6cc4ab51e3a26d4498a3b68a90ef47a2b73c8462fbfd369b17984bf8fc48"
 }
