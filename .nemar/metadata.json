@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_Auditory_Oddball_Raw_Data",
-  "description": "Raw 64-channel scalp EEG recorded at 1024 Hz with a BioSemi ActiveTwo system from 21 healthy adults performing an audio-spatial attention task. White noise was presented to both ears and an oddball sequence of pure tones (85% standard, 15% deviant) to one ear. Participants attended one ear and reported single or double gaps in the white noise. The data are unfiltered continuous BDF recordings, one per participant, and form the replication dataset for a Bayesian model selection study of M/EEG group data.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. Each participant completed eight blocks of 190 s with 30 gap targets per block. Standard and deviant tones were 500 or 550 Hz, and the attended ear was instructed per block. Triggers for targets, standards and deviants are stored in the BDF Status channel.",
+  "description": "Raw scalp EEG recorded with a BioSemi ActiveTwo system (64 scalp channels plus external electrodes, 1024 Hz) from 21 healthy adults performing an audio-spatial attention task. White noise was presented to both ears and an oddball sequence of pure tones (85% standard, 15% deviant) to one ear. Participants attended one ear and reported gaps in the white noise while ignoring the tones. The dataset is the raw replication dataset accompanying a Bayesian model selection methods paper for group M/EEG studies.",
+  "methods_description": "Continuous BioSemi ActiveTwo BDF recordings at 1024 Hz with 64 scalp electrodes (10-10 system), EOG electrodes and additional external electrodes, with triggers in the Status channel. Participants completed eight blocks of 190 s, each with 30 gap targets. Standard and deviant tones were 500 or 550 Hz, and attended-ear instructions varied across blocks. No filtering, re-referencing, resampling or epoching was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "21deb9ce447989e9a493c6697e76471c324c6f4ab82d26a20f4712c883f69bfe"
+  "source_hash": "658e4033b1003e2eaf9cdcd4f04c7345af75f5d4fb5ea99aed6183f1f2c6387f"
 }
