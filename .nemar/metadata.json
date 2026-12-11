@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_Auditory_Oddball_Raw_Data",
-  "description": "Raw 64-channel BioSemi EEG recorded at 1024 Hz from 21 healthy adults performing an audio-spatial attention oddball task. White noise was presented to both ears with a sequence of standard (85%) and deviant (15%) pure tones to one ear, while participants attended to one ear and reported gaps in the noise on that side. Each participant has one continuous, unprocessed BDF recording, converted to BIDS from a Figshare source record. This deposit is the raw replication dataset from Harris et al. (2018, Figshare 10.6084/m9.figshare.5769141.v1), not the original paradigm's cohort (Garrido et al., 2017, doi:10.1093/cercor/bhx087) or the separately archived preprocessed release.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. The task comprised eight blocks of 190 s with 30 gap targets each, attended-ear instructions, and standard/deviant tones at 500 or 550 Hz. Triggers are stored in the BDF Status channel. No filtering, re-referencing, resampling or epoching was applied.",
+  "description": "Raw 64-channel scalp EEG recorded at 1024 Hz with a BioSemi ActiveTwo system from 21 healthy adults performing an audio-spatial attention task. White noise was presented to both ears and an oddball sequence of pure tones (85% standard, 15% deviant) to one ear. Participants attended one ear and reported single or double gaps in the white noise. The data are unfiltered continuous BDF recordings, one per participant, and form the replication dataset for a Bayesian model selection study of M/EEG group data.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp electrodes in the 10-10 system plus external and EOG electrodes) at 1024 Hz. Each participant completed eight blocks of 190 s with 30 gap targets per block. Standard and deviant tones were 500 or 550 Hz, and the attended ear was instructed per block. Triggers for targets, standards and deviants are stored in the BDF Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "mismatch negativity"
     },
     {
-      "term": "BioSemi"
+      "term": "Bayesian model selection"
     },
     {
       "term": "Attention",
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "73ad6cc4ab51e3a26d4498a3b68a90ef47a2b73c8462fbfd369b17984bf8fc48"
+  "source_hash": "21deb9ce447989e9a493c6697e76471c324c6f4ab82d26a20f4712c883f69bfe"
 }
